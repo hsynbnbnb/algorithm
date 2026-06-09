@@ -1,0 +1,1 @@
+{"name":"Local: 草稿","url":"d:\\devc++\\蓝桥云课\\草稿.cpp","tests":[{"id":1766988732992,"input":"3 6\n5 3 8\n2 3 1\n10 4 3 1 1 9","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\蓝桥云课\\草稿.cpp","group":"local","local":true}

@@ -1,0 +1,35 @@
+#include<bits/stdc++.h>
+using namespace std;
+string tran(string a){
+	//toupper
+	//tolower
+	string ans="";
+	for(int i=0;i<a.size();i++){
+		ans+=tolower(a[i]);//ans = tolower(a[i]) + ans; 这句代码报错的原因是 类型不匹配 这样写没问题了 
+	}
+	cout<<ans<<endl;
+	return ans;
+}
+int main(){
+	int m,n;
+	cin>>m>>n;
+	map<string,int>mp;
+	for(int i=0;i<m+n;i++){
+		string b;
+		cin>>b;
+		mp.[tran(b)]++;
+	}
+	int com;
+	int diff;
+	for(auto&p:mp){
+		if(p->second==1){
+			diff++;
+		}
+		if(p->second>1){
+			com++;
+		}
+	}
+	cout<<com<<endl;
+	cout<<diff<<endl;
+	return 0;
+}

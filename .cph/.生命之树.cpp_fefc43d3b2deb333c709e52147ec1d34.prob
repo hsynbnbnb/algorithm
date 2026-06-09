@@ -1,0 +1,1 @@
+{"name":"Local: 生命之树","url":"d:\\devc++\\生命之树.cpp","tests":[{"id":1773736861317,"input":"5\n1 -2 -3 4 5\n4 2\n3 1\n1 2\n2 5","output":"8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\生命之树.cpp","group":"local","local":true}

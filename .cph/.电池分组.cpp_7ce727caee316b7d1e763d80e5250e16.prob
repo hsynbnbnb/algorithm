@@ -1,0 +1,1 @@
+{"name":"Local: 电池分组","url":"d:\\devc++\\电池分组.cpp","tests":[{"id":1775634676877,"input":"2\n3\n1 2 3\n4\n1 2 3 4","output":"YES\nNO"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\电池分组.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: 完全二叉树的权值","url":"d:\\devc++\\完全二叉树的权值.cpp","tests":[{"id":1773742851156,"input":"7\n1 6 5 4 3 2 1","output":"2"},{"id":1773743399683,"input":"1\n5","output":"1"},{"id":1773743423370,"input":"10\n2 -10 0 6 0 8 -6 2 -2 -9","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\完全二叉树的权值.cpp","group":"local","local":true}

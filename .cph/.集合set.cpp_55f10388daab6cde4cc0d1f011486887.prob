@@ -1,0 +1,1 @@
+{"name":"Local: 集合set","url":"d:\\devc++\\集合set.cpp","tests":[{"id":1772708532951,"input":"5 3\n1 2 3 0 4\n1 3\n2 3 4\n2 3 5\n2 1 2\n2 1 2\n2 3 5\n","output":"wrong\nwrong\ncorrect\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\集合set.cpp","group":"local","local":true}

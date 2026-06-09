@@ -1,0 +1,1 @@
+{"name":"Local: MC0552 伏兵暗室设宴","url":"d:\\devc++\\MC0552 伏兵暗室设宴.cpp","tests":[{"id":1776941154660,"input":"3\n100","output":"3"},{"id":1776941176828,"input":"6\n100001","output":"40"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\MC0552 伏兵暗室设宴.cpp","group":"local","local":true}

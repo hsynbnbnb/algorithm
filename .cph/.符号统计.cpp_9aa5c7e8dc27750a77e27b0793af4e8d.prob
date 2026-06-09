@@ -1,0 +1,1 @@
+{"name":"Local: 符号统计","url":"d:\\devc++\\符号统计.cpp","tests":[{"id":1776157922351,"input":"5 2\nababc\n1 5\n2 5","output":"25 1\n24 2"},{"id":1776159589371,"input":"1 1\na\n1 1","output":"25 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\符号统计.cpp","group":"local","local":true}

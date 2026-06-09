@@ -1,0 +1,1 @@
+{"name":"Local: MC0550 鱼肠剑试锋芒","url":"d:\\devc++\\MC0550 鱼肠剑试锋芒.cpp","tests":[{"id":1776767861566,"input":"5 3\n6 6 7 9 10\n2\n1\n2","output":"18\n18\n7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\MC0550 鱼肠剑试锋芒.cpp","group":"local","local":true}

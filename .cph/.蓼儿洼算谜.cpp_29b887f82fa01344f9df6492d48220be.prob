@@ -1,0 +1,1 @@
+{"name":"Local: 蓼儿洼算谜","url":"d:\\devc++\\蓼儿洼算谜.cpp","tests":[{"id":1776339666470,"input":"2\n1 2","output":"1"},{"id":1776340666751,"input":"3\n3 2 1","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\devc++\\蓼儿洼算谜.cpp","group":"local","local":true}
